@@ -1,0 +1,15 @@
+﻿@page "{id}"
+@model WebApplication1.Pages.Admin.DeleteModel
+@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Delete Users";
+}
+
+<h2>Delete User</h2>
+
+<p>Are you sure you want to delete <strong>@Model.User.FName @Model.User.LName</strong>?</p>
+
+<form method="post">
+    <button class="btn btn-danger" type="submit">Yes, Delete</button>
+    <a asp-page="/admin/Users" class="btn btn-secondary">Cancel</a>
+</form>

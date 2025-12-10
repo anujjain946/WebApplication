@@ -1,0 +1,58 @@
+﻿@page "{id}"
+@model WebApplication1.Pages.Admin.EditModel
+@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Add Users";
+}
+
+<div class="card p-4 shadow-sm mt-4">
+    <h2 class="mb-4">Edit User</h2>
+
+    <form method="post">
+
+        <input type="hidden" asp-for="User.Id" />
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label class="form-label">First Name</label>
+                <input asp-for="User.FName" class="form-control" />
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Last Name</label>
+                <input asp-for="User.LName" class="form-control" />
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Role</label>
+            <input asp-for="User.RoleId" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Contact</label>
+            <input asp-for="User.Contact" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input asp-for="User.EmailId" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Address</label>
+            <input asp-for="User.Address" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Username</label>
+            <input asp-for="User.Username" class="form-control" />
+        </div>
+
+  
+
+        <button class="btn btn-primary">Update</button>
+        <a asp-page="/admin/Users" class="btn btn-secondary ms-2">Cancel</a>
+
+    </form>
+</div>
